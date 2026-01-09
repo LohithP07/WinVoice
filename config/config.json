@@ -1,0 +1,18 @@
+{
+  "wake_word_enabled": true,
+  "wake_word": "jarvis",
+  "use_local_llm": true,
+  "llm_model": "phi3:mini",
+  "listen_hotkey": "ctrl+alt+v",
+  "exit_hotkey": "ctrl+alt+q",
+
+  "workflows": {
+    "work mode": [
+      {"action": "open_app", "value": "chrome"},
+      {"action": "open_app", "value": "code"}
+    ],
+    "focus mode": [
+      {"action": "open_app", "value": "notepad"}
+    ]
+  }
+}
